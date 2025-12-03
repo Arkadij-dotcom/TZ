@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Анкета Технического Задания — Премиальное Бюро</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    margin: 0; padding: 40px;
+    color: #222;
+}
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+}
+h1, h2 {
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+section { margin-bottom: 40px; }
+label { display: block; margin: 12px 0 4px; font-weight: 600; }
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+textarea { height: 120px; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Анкета Технического Задания</h1>
+
+<section>
+<h2>1. Данные заказчика</h2>
+<label>ФИО</label>
+<input type="text">
+<label>Контакты</label>
+<input type="text">
+</section>
+
+<section>
+<h2>2. Участок</h2>
+<label>Адрес участка</label>
+<input type="text">
+<label>Площадь участка (сот)</label>
+<input type="number">
+</section>
+
+<section>
+<h2>3. Дом</h2>
+<label>Ориентировочная площадь</label>
+<input type="number">
+<label>Количество этажей</label>
+<select>
+<option>1</option><option>2</option><option>3</option>
+</select>
+<label>Пожелания к стилю</label>
+<textarea></textarea>
+</section>
+
+<section>
+<h2>4. Планировочные предпочтения</h2>
+<label>Количество спален</label>
+<input type="number">
+<label>Количество санузлов</label>
+<input type="number">
+<label>Особые помещения (сауна, кабинет, гардеробная…)</label>
+<textarea></textarea>
+</section>
+
+<section>
+<h2>5. Экстерьер</h2>
+<label>Материалы фасадов</label>
+<textarea></textarea>
+<label>Пожелания к освещению</label>
+<textarea></textarea>
+</section>
+
+<section>
+<h2>6. Дополнительно</h2>
+<label>Комментарии</label>
+<textarea></textarea>
+</section>
+
+</div>
+</body>
+</html>
